@@ -1,1 +1,1 @@
-                                                                                                                               © 2023, AgileMinds
+© 2023, AgileMinds
