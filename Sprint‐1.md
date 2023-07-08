@@ -4,10 +4,8 @@ Daily Scrum calls are scheduled on Microsoft Teams.
 
 Meeting invite: [Daily Scrum Call](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTEwOGI2ZWQtYTM1Ny00NWUxLWFiMmEtMGU5ZDg5MmViOTZi%40thread.v2/0?context=%7b%22Tid%22%3a%225569f185-d22f-4e13-9850-ce5b1abcd2e8%22%2c%22Oid%22%3a%22e4990cd0-648e-48b4-91c5-42f842c860d8%22%7d)
 
-Meeting ID: 291 163 062 974 
+Meeting ID: 291 163 062 974  
 Passcode: j2nH3U
-
-
 
 ## Sprint 1 Requirements: 
 |Activities| Sprint Details| Weight |
