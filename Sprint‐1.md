@@ -25,3 +25,10 @@ Meeting invite: [Daily Scrum Call](https://meet.google.com/mwk-xnfx-ets)
 
 
 
+## Concrete tasks finished
+
+## Features implemented 
+
+## Bugs fixed
+
+
