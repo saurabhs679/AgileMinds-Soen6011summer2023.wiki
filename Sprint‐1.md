@@ -21,7 +21,7 @@ Passcode: j2nH3U
 |09-Jul-2023| 9:00 -9:15 PM | | |
 
 ## Minutes of Meeting
-<Add MOM here>
+### Add MOM here ###
  
 ### Week - 2 
 |Date| Time| Attendees| Optional |
@@ -29,7 +29,7 @@ Passcode: j2nH3U
 |11-Jul-2023| 9:00 -9:15 PM | All | None |
 
 ## Minutes of Meeting
-<Add MOM here>
+### Add MOM here ###
 
 ## Concrete tasks finished
 
