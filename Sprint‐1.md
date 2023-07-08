@@ -12,12 +12,12 @@ Meeting invite: [Daily Scrum Call](https://meet.google.com/mwk-xnfx-ets)
 ## Week - 1 : Daily Scrum
 |Date| Time| Attendees| Optional |
 |:---------:|:---------:|:---------:|:---------:|
-|05-Jul-2023| 9:00 -9:15 AM | All | None |
-|06-Jul-2023| 9:00 -9:15 AM | All | None |
-|07-Jul-2023| 9:00 -9:15 AM | All | None |
-|08-Jul-2023| 9:00 -9:15 AM | All | None |
-|09-Jul-2023| 9:00 -9:15 AM | | |
-|10-Jul-2023| 9:00 -9:15 AM | | |
+|05-Jul-2023| 9:00 -9:15 PM | All | None |
+|06-Jul-2023| 9:00 -9:15 PM | All | None |
+|07-Jul-2023| 9:00 -9:15 PM | All | None |
+|08-Jul-2023| 9:00 -9:15 PM | All | None |
+|09-Jul-2023| 9:00 -9:15 PM | | |
+|10-Jul-2023| 9:00 -9:15 PM | | |
 
 ## Minutes of Meeting
 
