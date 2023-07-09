@@ -20,7 +20,7 @@ Passcode: j2nH3U
 |07-Jul-2023| 9:00 -9:15 PM | All | None |
 |09-Jul-2023| 9:00 -9:15 PM | | |
 
-## Minutes of Meeting
+### Minutes of Meeting
 Summary of meeting on 07-Jul-2023 at 7:15PM EST:
 
 * Initialized a formal plan for creation of GitHub repository and assigned ourselves as contributors.  
@@ -34,7 +34,7 @@ Summary of meeting on 07-Jul-2023 at 7:15PM EST:
 |:---------:|:---------:|:---------:|:---------:|
 |11-Jul-2023| 9:00 -9:15 PM | All | None |
 
-## Minutes of Meeting
+### Minutes of Meeting
 ### Add MOM here ###
 
 ## Concrete tasks finished
