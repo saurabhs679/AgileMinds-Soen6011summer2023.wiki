@@ -18,7 +18,7 @@ Passcode: j2nH3U
 |:---------:|:---------:|:---------:|:---------:|
 |05-Jul-2023| 9:00 -9:15 PM | All | None |
 |07-Jul-2023| 9:00 -9:15 PM | All | None |
-|09-Jul-2023| 9:00 -9:15 PM | | |
+|09-Jul-2023| 9:00 -9:15 PM | All | None |
 
 ### Minutes of Meeting
 Summary of meeting on 07-Jul-2023 at 7:15PM EST:
@@ -35,7 +35,13 @@ Summary of meeting on 07-Jul-2023 at 7:15PM EST:
 |11-Jul-2023| 9:00 -9:15 PM | All | None |
 
 ### Minutes of Meeting
-### Add MOM here ###
+Summary of meeting on 11-Jul-2023 at 7:15PM EST:
+
+* Discussed on the suitable technologies for initializing the project.  
+* Finalized the technologies to be used based on the team's confidence and time.
+* Commenting and reviewing the sprint 1 task dashboard. 
+* Discussed about the progress on the user stories and tasks assigned to team.
+* Updating and Finalizing the content of the readme file and the sprint1 document to be submitted.
 
 ## Concrete tasks finished
 
