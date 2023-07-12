@@ -7,6 +7,10 @@ Meeting invite: [Daily Scrum Call](https://teams.microsoft.com/l/meetup-join/19%
 Meeting ID: 291 163 062 974  
 Passcode: j2nH3U
 
+## Sprint-1 Task Board:
+Please find the Sprint Board here:
+https://github.com/users/saurabhs679/projects/1
+
 ## Requirements: 
 |Activities| Sprint Details| Weight |
 |:---------|:---------|:---------|
