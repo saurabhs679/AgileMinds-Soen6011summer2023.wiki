@@ -16,32 +16,44 @@ Passcode: j2nH3U
 ### Week - 1 
 |Date| Time| Attendees| Optional |
 |:---------:|:---------:|:---------:|:---------:|
-|05-Jul-2023| 9:00 -9:15 PM | All | None |
-|07-Jul-2023| 9:00 -9:15 PM | All | None |
-|09-Jul-2023| 9:00 -9:15 PM | All | None |
+|05-Jul-2023| 9:00 - 9:15 PM | All | None |
+|07-Jul-2023| 9:00 - 9:15 PM | All | None |
+|09-Jul-2023| 9:00 - 9:15 PM | All | None |
 
 ### Minutes of Meeting
-Summary of meeting on 07-Jul-2023 at 7:15PM EST:
+Summary of meeting on 05-Jul-2023 at 9:00 PM EST:
 
-* Initialized a formal plan for creation of GitHub repository and assigned ourselves as contributors.  
+### Minutes of Meeting
+Summary of meeting on 07-Jul-2023 at 9:00 PM EST:
+
+* Initialized a formal plan for the creation of the GitHub repository and assigned ourselves as contributors.  
 * Discussed the potential requirements of the project and comprehended them.  
-* Finalized the contents of the Read.me file.  
-* All the members of the team will focus on the required components and do an extensive research to find the correct technologies for this project.  
-* The division of each member's contribution to the project is yet to decided and will be decided in the upcoming meetings.  
+* Finalized the contents of the ReadMe.md file.  
+* All the members of the team will focus on the required components and do extensive research to find the correct technologies for this project.  
+* The division of each member's contribution to the project is yet to be decided and will be discussed in the upcoming meetings.  
  
+### Minutes of Meeting
+Summary of meeting on 09-Jul-2023 at 9:00 PM EST:
+
+* Brainstorm session to understand the requirements and technologies that can be used for development.
+* Understand the key software development roles each one of us can act on during the sprint.
+* Discuss individual programming strengths and how each one can contribute to the overall SDLC.
+* Divide sprint into user stories and tasks to be carried out by each team member for Sprint-1.
+
 ### Week - 2 
 |Date| Time| Attendees| Optional |
 |:---------:|:---------:|:---------:|:---------:|
-|11-Jul-2023| 9:00 -9:15 PM | All | None |
+|11-Jul-2023| 9:00 - 9:15 PM | All | None |
 
 ### Minutes of Meeting
-Summary of meeting on 11-Jul-2023 at 7:15 PM EST:
+Summary of meeting on 11-Jul-2023 at 9:00 PM EST:
 
 * Discussed the suitable technologies for initializing the project.  
 * Finalized using modern web technologies, such as HTML, CSS, JavaScript, and a modern web framework like React based on the team's confidence and time.
 * Commenting and reviewing the sprint 1 task dashboard. 
 * Discussed the progress of the user stories and tasks assigned to the team.
 * Updating and Finalizing the content of the readme file and the sprint1 document to be submitted.
+* Plan for Sprint-2 user stories and associated tasks.
 
 ## Concrete tasks finished
 
