@@ -20,11 +20,11 @@ Passcode: j2nH3U
 |07-Jul-2023| 9:00 - 9:15 PM | All | None |
 |09-Jul-2023| 9:00 - 9:15 PM | All | None |
 
-### Minutes of Meeting
-Summary of meeting on 05-Jul-2023 at 9:00 PM EST:
+### Minutes of Meeting on 05-Jul-2023 at 9:00 PM EST
+Agenda:
 
-### Minutes of Meeting
-Summary of meeting on 07-Jul-2023 at 9:00 PM EST:
+### Minutes of Meeting on 07-Jul-2023 at 9:00 PM EST
+Agenda:
 
 * Initialized a formal plan for the creation of the GitHub repository and assigned ourselves as contributors.  
 * Discussed the potential requirements of the project and comprehended them.  
@@ -32,8 +32,8 @@ Summary of meeting on 07-Jul-2023 at 9:00 PM EST:
 * All the members of the team will focus on the required components and do extensive research to find a suitable framework for this project.  
 * The division of each member's contribution to the project is yet to be decided and will be discussed in the upcoming meetings.  
  
-### Minutes of Meeting
-Summary of meeting on 09-Jul-2023 at 9:00 PM EST:
+### Minutes of Meeting on 09-Jul-2023 at 9:00 PM EST
+Agenda:
 
 * Brainstorm session to understand the requirements and technologies that can be used for development.
 * Understand the key software development roles each one of us can act on during the sprint.
@@ -45,8 +45,8 @@ Summary of meeting on 09-Jul-2023 at 9:00 PM EST:
 |:---------:|:---------:|:---------:|:---------:|
 |11-Jul-2023| 9:00 - 9:15 PM | All | None |
 
-### Minutes of Meeting
-Summary of meeting on 11-Jul-2023 at 9:00 PM EST:
+### Minutes of Meeting on 11-Jul-2023 at 9:00 PM EST
+Agenda:
 
 * Discussed the suitable technologies for initializing the project.  
 * Finalized using modern web technologies, such as HTML, CSS, JavaScript, and a modern web framework like React based on the team's confidence and time.
