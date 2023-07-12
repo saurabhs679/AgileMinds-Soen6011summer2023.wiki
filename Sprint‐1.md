@@ -16,7 +16,7 @@ https://github.com/users/saurabhs679/projects/1
 |:---------|:---------|:---------|
 |1. GitHub Initiation <br/> 2. README file submission  <br/> 3. Task Breakdown  <br/> 4. Commits of all members | • README file with  <br/> 1. Description of the Project  <br/> 2. Team Members and roles  <br/> 3. Project Approach and Technology <br/> • Document(s) with  <br/> 1. 4 user stories backlog for Sprint1  <br/> 2. Task Breakdown (details of the stories with team members responsibility, if known, for the current sprint). <br/> 3. Open issues or plan for next Sprint  <br/> • Meetings Minutes file (minutes files should be named<teamName_Sprint#_meetingnumber_meetingd ate> | 5% |
 
-## Daily Scrum:
+## Scrum meetings:
 ### Week - 1 
 |Date| Time| Attendees| Optional |
 |:---------:|:---------:|:---------:|:---------:|
@@ -26,6 +26,12 @@ https://github.com/users/saurabhs679/projects/1
 
 ### Minutes of Meeting on 05-Jul-2023 at 9:00 PM EST
 Agenda:
+* Introductions and team formation.
+* Discussion of individual experience and strengths.
+* Availability for Regular Scrum Meetings
+* Next steps and action items
+
+Next meeting: 07-Jul-2023 at 9:00 PM EST
 
 ### Minutes of Meeting on 07-Jul-2023 at 9:00 PM EST
 Agenda:
@@ -35,7 +41,10 @@ Agenda:
 * Finalized the contents of the ReadMe.md file.  
 * All the members of the team will focus on the required components and do extensive research to find a suitable framework for this project.  
 * The division of each member's contribution to the project is yet to be decided and will be discussed in the upcoming meetings.  
+
+Next meeting: 09-Jul-2023 at 9:00 PM EST
  
+
 ### Minutes of Meeting on 09-Jul-2023 at 9:00 PM EST
 Agenda:
 
@@ -43,6 +52,8 @@ Agenda:
 * Understand the key software development roles each one of us can act on during the sprint.
 * Discuss individual programming strengths and how each one can contribute to the overall SDLC.
 * Divide sprint into user stories and tasks to be carried out by each team member for Sprint-1.
+
+Next meeting: 11-Jul-2023 at 9:00 PM EST
 
 ### Week - 2 
 |Date| Time| Attendees| Optional |
@@ -58,6 +69,8 @@ Agenda:
 * Discussed the progress of the user stories and tasks assigned to the team.
 * Updating and Finalizing the content of the readme file and the sprint1 document to be submitted.
 * Plan for Sprint-2 user stories and associated tasks.
+
+Next meeting: 13-Jul-2023 at 9:00 PM EST
 
 ## Concrete tasks finished
 
