@@ -29,7 +29,7 @@ Summary of meeting on 07-Jul-2023 at 9:00 PM EST:
 * Initialized a formal plan for the creation of the GitHub repository and assigned ourselves as contributors.  
 * Discussed the potential requirements of the project and comprehended them.  
 * Finalized the contents of the ReadMe.md file.  
-* All the members of the team will focus on the required components and do extensive research to find the correct technologies for this project.  
+* All the members of the team will focus on the required components and do extensive research to find a suitable framework for this project.  
 * The division of each member's contribution to the project is yet to be decided and will be discussed in the upcoming meetings.  
  
 ### Minutes of Meeting
