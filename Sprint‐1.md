@@ -73,9 +73,68 @@ Agenda:
 Next meeting: 13-Jul-2023 at 9:00 PM EST
 
 ## Concrete tasks finished
+Sprint-1 mainly consisted of the below user stories and associated tasks,
+
+User Story 1: README file with a description of the project
+Tasks:
+1. Research and gather information about the project's purpose and goals.
+2. Write a clear and concise description of the project.
+3. Format the README file and ensure it is easily readable.
+
+User Story 2: README file with team members and roles
+Tasks:
+1. Collect information about all team members and their respective roles.
+2. Compile the team members' names and roles in the README file.
+3. Review and update the README file as new team members join or roles change.
+
+User Story 3: README file with project approach and technology
+Tasks:
+1. Understand the project's development approach and technology stack being used.
+2. Document the project approach, including methodologies or frameworks.
+3. List the technologies and tools used in the project.
+4. Update the README file with the project approach and technology details.
+
+User Story 4: Document with 4 user stories backlog for Sprint 1
+Tasks:
+1. Gather requirements and user stories from stakeholders or product owners.
+2. Prioritize and select four user stories for Sprint 1.
+3. Document each user story, including a clear description and acceptance criteria.
+4. Validate the user stories with the product owner before finalizing the backlog.
+
+User Story 5: Document with task breakdown for Sprint 1
+Tasks:
+1. Break down each user story into smaller tasks or subtasks.
+2. Assign team members to each task based on their skills and availability.
+3. Document the task breakdown, including task descriptions and responsible team members.
+4. Ensure the task breakdown aligns with the estimated effort for each user story.
+
+User Story 6: Document with open issues or plan for next Sprint
+Tasks:
+1. Review the project status and identify any open issues or blockers.
+2. Document the open issues or challenges faced in the current sprint.
+3. Discuss and propose solutions or plans to address the open issues.
+4. Prepare a plan for the next sprint, including the user stories to be included and any adjustments to the project timeline.
+
+User Story 7: Meetings Minutes file for each sprint meeting
+Tasks:
+1. Attend each sprint meeting and take detailed minutes.
+2. Record discussions, decisions, action items, and any important points discussed during the meeting.
+3. Organize the meeting minutes by date and assign a unique identifier for each meeting.
+4. Save the meeting minutes file using the format "<teamName_Sprint#_meetingnumber_meetingdate>".
+
+All the above-mentioned user stories and tasks were completed and Sprint was closed.
 
 ## Features implemented 
+No workable feature was implemented as part of this SPrint.
 
 ## Bugs fixed
+No bugs were reported as part of this Sprint.
+
+## Sprint Retrospective : 
+Sprint retrospective to be scheduled on 13th July 2023.
+
+## Sprint 2 - Plan  
+Sprint-2 plan available https://github.com/users/saurabhs679/projects/5
+
 
 
