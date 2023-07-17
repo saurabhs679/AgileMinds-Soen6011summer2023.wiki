@@ -1,6 +1,10 @@
 # Sprint-2: Core features implementation. 
 infrastructure and continuous integration infrastructure
 
+## Sprint-2 Task Board:
+Please find the Sprint Board here:  
+[Sprint-2 Task Board](https://github.com/users/saurabhs679/projects/5)
+
 ## Core features required:
 1. Browsing for available postings.
 2. Adding and managing postings to the System by the Employers. 
