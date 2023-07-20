@@ -22,4 +22,3 @@ Please find the Sprint Board here:
 2. Employers can post jobs on their dashboards. 
 3. Employers can track any job postings. 
 4. Employers can view detailed information about each candidate. 
-
