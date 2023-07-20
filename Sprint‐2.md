@@ -16,8 +16,27 @@ Please find the Sprint Board here:
 |16-Jul-2023| 1.00 - 2.00 PM | All | None |
 |18-Jul-2023| 9:00 - 10:00 PM | All | None |
 
+### Minutes of Meeting on 16-Jul-2023 at 1:00 PM EST
+Agenda:
+· Review of sprint 1 achievements and retrospective.
+· Detailed discussion on the specific tasks required to achieve the objectives of Sprint 2.
+· Tasks breakdown and assignment.
+· Discussion on UI elements and layouts.
+· Finalized the basic functionalities of each UI.
+· Review of JSON data requirements for the job portal.
+· Discussion on the JSON structure for admin, candidate and employers.
+· Identification of additional JSON data entities (if applicable).
+· Updating and finalizing the content of the readme file and the sprint2 document to be submitted.
 
+Next meeting: 18-Jul-2023 at 9:00 PM EST
 
+### Minutes of Meeting on 18-Jul-2023 at 9:00 PM EST
+Agenda:
+
+· Review of sprint 2 progress.
+· Discussion on UI elements and layouts and their functionalities.
+· Team members to complete any unfinished tasks from sprint 2.
+· Discussion of any changes to project scope or requirements.  
 
 
 ## Core features required:
