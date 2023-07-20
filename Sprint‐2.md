@@ -13,9 +13,9 @@ Please find the Sprint Board here:
 ### Week - 1 
 |Date| Time| Attendees| Optional |
 |:---------:|:---------:|:---------:|:---------:|
-|05-Jul-2023| 9:00 - 9:15 PM | All | None |
-|07-Jul-2023| 9:00 - 9:15 PM | All | None |
-|09-Jul-2023| 9:00 - 9:15 PM | All | None |
+|16-Jul-2023| 1.00 - 2.00 PM | All | None |
+|18-Jul-2023| 9:00 - 10:00 PM | All | None |
+
 
 
 
