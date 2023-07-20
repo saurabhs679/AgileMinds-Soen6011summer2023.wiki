@@ -17,12 +17,12 @@ Please find the Sprint Board here:
 |1. GitHub Initiation <br/> 2. README file submission  <br/> 3. Task Breakdown  <br/> 4. Commits of all members | • README file with  <br/> 1. Description of the Project  <br/> 2. Team Members and roles  <br/> 3. Project Approach and Technology <br/> • Document(s) with  <br/> 1. 4 user stories backlog for Sprint1  <br/> 2. Task Breakdown (details of the stories with team members responsibility, if known, for the current sprint). <br/> 3. Open issues or plan for next Sprint  <br/> • Meetings Minutes file (minutes files should be named<teamName_Sprint#_meetingnumber_meetingd ate> | 5% |
 
 ## Scrum meetings:
-### Week - 1 
+### Week - 3 
 |Date| Time| Attendees| Optional |
 |:---------:|:---------:|:---------:|:---------:|
-|05-Jul-2023| 9:00 - 9:15 PM | All | None |
-|07-Jul-2023| 9:00 - 9:15 PM | All | None |
-|09-Jul-2023| 9:00 - 9:15 PM | All | None |
+|16-Jul-2023| 1.00 - 2.00 PM | All | None |
+|18-Jul-2023| 9:00 - 9:15 PM | All | None |
+
 
 ### Minutes of Meeting on 05-Jul-2023 at 9:00 PM EST
 Agenda:
@@ -134,7 +134,7 @@ No bugs were reported as part of this Sprint.
 Sprint retrospective to be scheduled on 13th July 2023.
 
 ## Sprint 2 - Plan  
-Sprint-2 plan available [here](https://github.com/users/saurabhs679/projects/5)
+Sprint-2 plan available [here](https://github.com/users/saurabhs679/projects/3)
 
 
 
