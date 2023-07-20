@@ -56,7 +56,7 @@ No bugs were reported as part of this Sprint 2
 .
 
 ## Sprint Retrospective : 
-Sprint retrospective to be scheduled on 19th July 2023.
+Sprint retrospective to be scheduled on 21st July 2023.
 
 ## Sprint 3 - Plan  
 Sprint-3 plan available [here](https://github.com/users/saurabhs679/projects/5)
