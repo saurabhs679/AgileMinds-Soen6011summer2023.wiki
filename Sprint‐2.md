@@ -14,11 +14,12 @@ Please find the Sprint Board here:
 ## Core features required:
 1. Browsing for available postings.
 2. Adding and managing postings to the System by the Employers. 
-3. Candidates can apply to Employers job postings and get informed by the Employer if a candidate gets selected. 
+3. Candidates can apply to Employers' job postings and get informed by the Employer if a candidate gets selected. 
 4. Creating and Managing Student Profile
 
 ## Concrete tasks finished
+1. Employers can register & log in.
+2. Employers can post jobs on their dashboards. 
+3. Employers can track any job postings. 
+4. Employers can view detailed information about each candidate. 
 
-## Features implemented 
-
-## Bugs fixed
