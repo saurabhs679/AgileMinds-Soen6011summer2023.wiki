@@ -46,3 +46,4 @@ Agenda:
 2. Tracking for jobs as a candidate. 
 
 ## Initiate Testing
+Unit testing is an essential and exhilarating aspect of software development that fuels our passion for building robust and reliable code. As dedicated developers, we embrace unit testing with enthusiasm and vigor, recognizing its transformative impact on our projects and the entire software ecosystem. Here's why we have an unwavering zest for unit testing. 
