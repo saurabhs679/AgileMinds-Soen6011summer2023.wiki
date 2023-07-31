@@ -31,7 +31,7 @@ Agenda:
 
 Next meeting: 29-Jul-2023 at 9:30 PM EST
 
-### Minutes of Meeting on 18-Jul-2023 at 9:00 PM EST
+### Minutes of Meeting on 29-Jul-2023 at 9:00 PM EST
 Agenda:
 
 . Decide on the most appropriate framework(s) to be used for writing and executing unit tests
