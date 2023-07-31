@@ -19,27 +19,27 @@ Please find the Sprint Board here:
 
 ### Minutes of Meeting on 22-Jul-2023 at 9:30 PM EST
 Agenda:
-· Review of sprint 2 achievements and retrospective.
-· Detailed discussion on the specific tasks required to achieve the objectives of Sprint 3.
-· Tasks breakdown and assignment.
-· Discussion on UI elements and layouts.
-· Finalized the basic functionalities of each UI.
-. Discuss the role of unit testing in ensuring smooth integration and deployment.
-· Updating and finalizing the content of the readme file and the sprint3 document to be submitted.
-. Summarize the key action items and responsibilities assigned to team members.
-. Set the date and time for the next meeting, if applicable.
+* Review of sprint 2 achievements and retrospective.
+* Detailed discussion on the specific tasks required to achieve the objectives of Sprint 3.
+* Tasks breakdown and assignment.
+* Discussion on UI elements and layouts.
+* Finalized the basic functionalities of each UI.
+* Discuss the role of unit testing in ensuring smooth integration and deployment.
+* Updating and finalizing the content of the readme file and the sprint3 document to be submitted.
+* Summarize the key action items and responsibilities assigned to team members.
+* Set the date and time for the next meeting, if applicable.
 
 Next meeting: 29-Jul-2023 at 9:30 PM EST
 
 ### Minutes of Meeting on 29-Jul-2023 at 9:00 PM EST
 Agenda:
 
-. Decide on the most appropriate framework(s) to be used for writing and executing unit tests
-. Define specific unit test cases for critical functions and components identified earlier.
-. Discuss the format for reporting unit test results.
-. Decide on the frequency of sharing test reports with the team. 
-. Set deadlines for completing the unit testing tasks.
-· Discussion of any changes to project scope or requirements.  
+* Decide on the most appropriate framework(s) to be used for writing and executing unit tests
+* Define specific unit test cases for critical functions and components identified earlier.
+* Discuss the format for reporting unit test results.
+* Decide on the frequency of sharing test reports with the team. 
+* Set deadlines for completing the unit testing tasks.
+* Discussion of any changes to project scope or requirements.  
 
 ## Core features required:
 1. Apply for a job as a candidate using the candidate profile page.
