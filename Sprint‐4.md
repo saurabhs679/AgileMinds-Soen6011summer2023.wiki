@@ -11,7 +11,7 @@ Please find the Sprint Board here:
 |1. Complete Testing.   <br/> 2. Complete organization of Project   <br/>  3. Complete all required Features | • Documents with  <br/> 1. Complete all User stories for Sprint4  <br/> 2. Finalize the Project and Prepare for presentation!   <br/> 3.Working Continuous integration, Setup test environment, and working tests <br/> • Meetings Minutes file (minutes files should be named<teamName_Sprint#_meetingnumber_meetingd ate> <br/> • Implementation of all required features <br/> • Complete testing required for Sprint 4| 5%
 
 ## Scrum meetings:
-### Week - 6 
+### Week - 5 
 |Date| Time| Attendees| Optional |
 |:---------:|:---------:|:---------:|:---------:|
 |02-Aug-2023| 9.30 - 10.30 PM | All | None |
