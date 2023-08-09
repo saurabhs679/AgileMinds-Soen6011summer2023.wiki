@@ -25,6 +25,18 @@ Agenda:
 * Discussion of any changes to project scope or requirements.
 * Reflect on the project as a whole, considering all sprints and milestones.
 
+### Week - 6 
+|Date| Time| Attendees| Optional |
+|:---------:|:---------:|:---------:|:---------:|
+|07-Aug-2023| 9.30 - 10.30 PM | All | None |
+
+### Minutes of Meeting on 02-Aug-2023 at 9:30 PM EST
+Agenda:
+* Discuss UI changes that need to be taken care of.
+* Working model to access with Google Login.
+* Discuss changes needed on the Readme file.
+* Discuss unit tests and continuous integration with Azure.
+
 ## Initiate Login With Google
 In most real-world scenarios, using a Google API (OAuth) or other established authentication mechanisms is recommended. They provide better security, user experience, and scalability. Google APIs, especially OAuth-based authentication, provide a more secure way to handle user logins. User credentials are not stored locally, reducing the risk of data breaches.
 
