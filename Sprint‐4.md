@@ -30,7 +30,7 @@ Agenda:
 |:---------:|:---------:|:---------:|:---------:|
 |07-Aug-2023| 9.30 - 10.30 PM | All | None |
 
-### Minutes of Meeting on 02-Aug-2023 at 9:30 PM EST
+### Minutes of Meeting on 07-Aug-2023 at 9:30 PM EST
 Agenda:
 * Discuss UI changes that need to be taken care of.
 * Working model to access with Google Login.
