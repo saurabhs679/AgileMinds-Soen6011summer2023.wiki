@@ -24,3 +24,7 @@ Agenda:
 * Discuss implementing access with Google Login.
 * Discussion of any changes to project scope or requirements.
 * Reflect on the project as a whole, considering all sprints and milestones.
+
+## Initiate Login With Google
+In most real-world scenarios, using a Google API (OAuth) or other established authentication mechanisms is recommended. They provide better security, user experience, and scalability. Google APIs, especially OAuth-based authentication, provide a more secure way to handle user logins. User credentials are not stored locally, reducing the risk of data breaches.
+
